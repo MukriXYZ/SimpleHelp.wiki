@@ -19,7 +19,7 @@ Drag and drop the .jar on your plugins folder and then restart the server.
 | `/simplehelp add <arguments>` | simplehelp.admin | Add a new arguments on your config and commands |
 | `/simplehelp remove <arguments>` | simplehelp.admin | Remove an existing arguments from your config and commands |
 
-## custom-help.yml example (Updated 8/5/2019 | d/m/y)
+## custom-help.yml example (Updated 11/5/2019 | d/m/y)
 ```yaml
 # This is the default /help message.
 no-permissions: "&cYou have no permissions to use this commands."
@@ -34,6 +34,9 @@ default-help:
 custom-help:
   # This is the arguments /help <arguments> | eg /help 1 |
   # We recommend you to use only lowercase for the arguments.
+  # Available placeholders:-
+  # %name% | %displayname% | %level% | %death% | %kills% | %damage_dealt%
+  # %gamemode% | %chest_open% | %fish_caught% | %item_enchanted% | %mobs_killed%
   '1':
     # You can use your own permissions
     permission: "your.permissions"
